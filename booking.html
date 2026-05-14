@@ -1,0 +1,278 @@
+<!-- =========================================================
+FILE : booking.html
+BOOKING PAGE
+========================================================= -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Book Your Trip</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+
+  <header class="navbar booking-nav">
+
+    <div class="logo">
+      SkyRoute ✈
+    </div>
+
+    <nav>
+
+      <ul class="nav-links">
+
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Destinations</a></li>
+        <li><a href="#">Offers</a></li>
+        <li><a href="#">Support</a></li>
+
+      </ul>
+
+    </nav>
+
+  </header>
+
+  <!-- ================= HERO ================= -->
+
+  <section class="booking-hero">
+
+    <div class="booking-hero-text">
+
+      <h1>Book Your Dream Vacation</h1>
+
+      <p>
+        Find amazing places at exclusive prices.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- ================= BOOKING FORM ================= -->
+
+  <section class="booking-container">
+
+    <div class="booking-card">
+
+      <h2>Travel Reservation Form</h2>
+
+      <form id="bookingForm">
+
+        <div class="input-group">
+
+          <input 
+            type="text"
+            id="name"
+            required
+          >
+
+          <label>Full Name</label>
+
+        </div>
+
+        <div class="input-group">
+
+          <input 
+            type="email"
+            id="email"
+            required
+          >
+
+          <label>Email Address</label>
+
+        </div>
+
+        <div class="input-group">
+
+          <input 
+            type="tel"
+            id="phone"
+            required
+          >
+
+          <label>Phone Number</label>
+
+        </div>
+
+        <div class="input-group">
+
+          <select id="destination" required>
+
+            <option value=""></option>
+            <option>Maldives</option>
+            <option>Dubai</option>
+            <option>Paris</option>
+            <option>Bali</option>
+            <option>Singapore</option>
+
+          </select>
+
+          <label>Select Destination</label>
+
+        </div>
+
+        <div class="input-group">
+
+          <input 
+            type="date"
+            id="date"
+            required
+          >
+
+          <label>Travel Date</label>
+
+        </div>
+
+        <div class="input-group">
+
+          <input 
+            type="number"
+            id="people"
+            required
+          >
+
+          <label>Travelers</label>
+
+        </div>
+
+        <button type="submit" class="book-btn">
+          Confirm Booking
+        </button>
+
+      </form>
+
+    </div>
+
+  </section>
+
+  <!-- ================= DESTINATION CARDS ================= -->
+
+  <section class="places-section">
+
+    <div class="place-card">
+
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+
+      <div class="place-info">
+
+        <h3>Maldives</h3>
+
+        <p>Crystal clear water and luxury resorts.</p>
+
+      </div>
+
+    </div>
+
+    <div class="place-card">
+
+      <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a">
+
+      <div class="place-info">
+
+        <h3>Paris</h3>
+
+        <p>Romantic destinations and iconic landmarks.</p>
+
+      </div>
+
+    </div>
+
+    <div class="place-card">
+
+      <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c">
+
+      <div class="place-info">
+
+        <h3>Dubai</h3>
+
+        <p>Luxury shopping and thrilling adventures.</p>
+
+      </div>
+
+    </div>
+
+  </section>
+<!-- ================= CONTACT SECTION ================= -->
+
+<section class="contact-section">
+
+  <div class="contact-container">
+
+    <h2>Contact Us</h2>
+
+    <p class="contact-text">
+      Need help with your booking? Contact our travel experts anytime.
+    </p>
+
+    <div class="contact-cards">
+
+      <!-- PHONE -->
+
+      <div class="contact-card">
+
+        <div class="contact-icon">
+          📞
+        </div>
+
+        <h3>Phone</h3>
+
+        <p>
+          +91 98765 43210
+        </p>
+
+      </div>
+
+      <!-- EMAIL -->
+
+      <div class="contact-card">
+
+        <div class="contact-icon">
+          📧
+        </div>
+
+        <h3>Email</h3>
+
+        <p>
+          support@skyroute.com
+        </p>
+
+      </div>
+
+      <!-- LOCATION -->
+
+      <div class="contact-card">
+
+        <div class="contact-icon">
+          📍
+        </div>
+
+        <h3>Location</h3>
+
+        <p>
+          Chennai, Tamil Nadu, India
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
